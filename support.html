@@ -1,31 +1,154 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our Euchre Support</title><style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;color:#1d1d2b;margin:0;background:#f6f4ff}
-header{background:linear-gradient(160deg,#5b3df5,#2f7bff);color:#fff;padding:34px 20px;text-align:center}
-header h1{margin:0;font-size:2rem}header p{margin:6px 0 0;opacity:.9}
-main{max-width:760px;margin:0 auto;padding:22px 20px 50px}
-h2{margin-top:1.8em;color:#3a2bb8}a{color:#2f5bd8}
-.card{background:#fff;border-radius:16px;padding:6px 20px 18px;box-shadow:0 2px 10px rgba(40,30,120,.08)}
-nav a{color:#fff;margin:0 10px;font-weight:600}footer{text-align:center;color:#6b6b80;font-size:.9rem;padding:20px}
-li{margin:.3em 0}</style></head><body>
-<header><h1>Our Euchre Support</h1><p>Help and contact</p><nav><a href="index.html">Home</a> <a href="support.html">Support</a> <a href="privacy.html">Privacy</a></nav></header>
-<main><div class="card"><h2>Contact</h2>
-<p>Email <strong>wenger317@gmail.com</strong>. We read every message and usually reply within a few days.</p>
-<h2>Common questions</h2>
-<h3>How do I play with friends in the same room?</h3>
-<p>One person taps <strong>Host a Table</strong>. Everyone else taps <strong>Join a Table</strong> and scans the QR code, or taps the table under "Tables nearby". Turn on Wi-Fi and Bluetooth, and tap Allow when the app asks to use the local network.</p>
-<h3>The other device can't find my table.</h3>
-<ul><li>Open Settings, then Our Euchre, and make sure <strong>Local Network</strong> is on.</li>
-<li>Make sure both devices have Wi-Fi and Bluetooth on and are close together.</li>
-<li>Make sure both devices have the same version of Our Euchre from the App Store.</li></ul>
-<h3>Can two devices on the same Apple ID play together?</h3>
-<p>Yes for nearby play. Each device is its own player. Online play through Game Center needs a different Game Center account on each device.</p>
-<h3>How do I play online?</h3>
-<p>Tap <strong>Play Online</strong>, then start a table and text your friends the six-letter code, invite Game Center friends, or try Quick Match. You need to be signed in to Game Center.</p>
-<h3>What is Stick the Dealer?</h3>
-<p>If everyone passes in both rounds, the dealer must name trump instead of the cards being dealt again. It is on by default. Change it under Settings (the gear on the home screen).</p>
-<h3>How do I erase my game history?</h3>
-<p>Open <strong>Rankings &amp; History</strong> on the home screen and tap the trash button. Deleting the app also removes everything.</p>
-<h3>Does the app need an account?</h3>
-<p>No. You type a first name once. There are no accounts or logins.</p></div></main>
-<footer>Our Euchre &middot; Made by Brandon Wenger &middot; Contact: wenger317@gmail.com</footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Euchre Support: help and contact</title>
+<meta name="description" content="Help for Our Euchre: how to play with friends nearby or online, fix a table that will not connect, and get in touch.">
+<meta name="theme-color" content="#4a2fe6">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://wenger317.github.io/our-euchre/support.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<!-- AT LAUNCH: remove the comment markers to show Apple's Smart App Banner in Safari.
+<meta name="apple-itunes-app" content="app-id=6842984771">
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Euchre">
+<meta property="og:title" content="Our Euchre Support: help and contact">
+<meta property="og:description" content="Help for Our Euchre: how to play with friends nearby or online, fix a table that will not connect, and get in touch.">
+<meta property="og:url" content="https://wenger317.github.io/our-euchre/support.html">
+<meta property="og:image" content="https://wenger317.github.io/our-euchre/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Our Euchre app icon and screenshots on a bright purple background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Our Euchre Support: help and contact">
+<meta name="twitter:description" content="Help for Our Euchre: how to play with friends nearby or online, fix a table that will not connect, and get in touch.">
+<meta name="twitter:image" content="https://wenger317.github.io/our-euchre/assets/img/share.png">
+<link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="spade" viewBox="0 0 100 100"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></symbol>
+<symbol id="heart" viewBox="0 0 100 100"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></symbol>
+<symbol id="diamond" viewBox="0 0 100 100"><path d="M50 4 90 50 50 96 10 50Z"/></symbol>
+<symbol id="club" viewBox="0 0 100 100"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></symbol>
+</defs></svg>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="36" height="36" alt="" aria-hidden="true">Our Euchre</a>
+    <nav class="nav" aria-label="Main">
+      <a class="opt2" href="index.html">Home</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a class="opt2" href="privacy.html">Privacy</a>
+      <a class="pill is-soon" data-store aria-disabled="true">Coming soon</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero" style="padding-bottom:clamp(60px,8vw,96px)">
+  <div class="wrap">
+    <span class="eyebrow">Support</span>
+    <h1>We're happy to help.</h1>
+    <p>Quick answers for playing together, fixing a table that won't connect, and how to reach a real person.</p>
+  </div>
+</section>
+<div class="page-body"><div class="wrap"><div class="sheet">
+  <div class="callout">
+    <div class="txt"><h2>Contact us</h2><p>Email <strong>wenger317@gmail.com</strong>. A real person reads every message and usually replies within a few days.</p></div>
+    <a class="btn btn-purple" href="mailto:wenger317@gmail.com?subject=Our%20Euchre%20help">Send an email</a>
+  </div>
+  <p style="margin-top:14px;font-size:.95rem">Helpful to include: your device (iPhone or iPad), your iOS version, and what happened. Please don't send passwords or personal details.</p>
+
+  <ul class="toc" aria-label="On this page">
+    <li><a href="#playing-together">Playing together</a></li>
+    <li><a href="#cant-connect">Can't connect?</a></li>
+    <li><a href="#table-mode">Table mode</a></li>
+    <li><a href="#online">Online play</a></li>
+    <li><a href="#rules">Rules and settings</a></li>
+    <li><a href="#your-data">Your data</a></li>
+  </ul>
+
+  <h2 id="playing-together">Playing together</h2>
+  <h3>How do I play with friends in the same room?</h3>
+  <p>One person taps <strong>Host a Table</strong>. Everyone else taps <strong>Join a Table</strong> and scans the QR code, or taps the table under <strong>Tables Nearby</strong>. Turn on Wi&#8209;Fi and Bluetooth, and tap Allow when the app asks to use the local network.</p>
+  <h3>What if I only have two or three people?</h3>
+  <p>A computer player fills any empty seat. Tap a player in the lobby to move seats, or tap <strong>Shuffle Teams</strong>.</p>
+  <h3>Can someone take over my seat?</h3>
+  <p>Yes. If you need to leave mid&#8209;game, a friend can sub in for your seat, with the host's OK.</p>
+
+  <h2 id="cant-connect">The other device can't find my table</h2>
+  <ol>
+    <li>Open <strong>Settings</strong>, then <strong>Our Euchre</strong>, and make sure <strong>Local Network</strong> is on.</li>
+    <li>Make sure both devices have <strong>Wi&#8209;Fi and Bluetooth</strong> on, and are close together. They don't need to be on the same Wi&#8209;Fi network.</li>
+    <li>Make sure everyone has the <strong>same version</strong> of Our Euchre. Open the App Store and tap Update if you see it. Different versions can't share a table.</li>
+    <li>Turn off Personal Hotspot on the hosting device, then try again.</li>
+    <li>Still stuck? Close the app on both devices, reopen it, and have the host start a new table.</li>
+  </ol>
+
+  <h2 id="table-mode">Table mode</h2>
+  <p>Table mode turns one iPad or iPhone into the shared table. It shows the played cards, the score, and trump. Each player holds their hand on their own phone.</p>
+  <ol>
+    <li>The host opens a lobby, and on the table device chooses <strong>Be the Table</strong>.</li>
+    <li>Everyone else joins on their phone by scanning the QR code or tapping the table under Tables Nearby.</li>
+    <li>Turn your phone <strong>sideways</strong> to see your hand. It buzzes when it's your turn, and the cards you can play lift up.</li>
+  </ol>
+  <p>Table mode follows the same steps for connecting, so the same fixes above apply.</p>
+
+  <h2 id="online">Online play</h2>
+  <h3>How do I play online?</h3>
+  <p>Tap <strong>Play Online</strong>, then start a table and text your friends the six&#8209;letter code, invite Game Center friends, or try Quick Match. You need to be signed in to Game Center in Settings on your device.</p>
+  <h3>Can two devices on the same Apple ID play together?</h3>
+  <p>Yes for nearby play, where each device is its own player. Online play through Game Center needs a <strong>different Game Center account on each device</strong>, because one account can't match itself.</p>
+
+  <h2 id="rules">Rules and settings</h2>
+  <h3>What is Stick the Dealer?</h3>
+  <p>If everyone passes in both rounds, the dealer must name trump instead of the cards being dealt again. It's on by default. Change it under <strong>Settings</strong> (the gear on the home screen).</p>
+  <h3>What is auto&#8209;play?</h3>
+  <p>When you have only one card left, or only one card that follows suit, the app can play it for you after a short pause and tell you why. You can turn this off in Settings.</p>
+  <h3>How many points do we play to?</h3>
+  <p>You can play to 5, 7, 10, 11, or 15 points. Choose it in the lobby before the game starts.</p>
+  <h3>New to Euchre?</h3>
+  <p>Open <strong>How to Play</strong> on the home screen, or see the <a href="index.html#how-to-play">basics on our home page</a>.</p>
+
+  <h2 id="your-data">Your data</h2>
+  <h3>How do I erase my game history?</h3>
+  <p>Open <strong>Rankings &amp; History</strong> on the home screen and tap the trash button. Deleting the app removes everything.</p>
+  <h3>Does the app need an account?</h3>
+  <p>No. You type a first name once. There are no accounts or logins. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <div class="callout" style="margin-top:36px">
+    <div class="txt"><h3>Didn't find your answer?</h3><p>Send us a note and we'll help you out.</p></div>
+    <a class="btn btn-purple" href="mailto:wenger317@gmail.com?subject=Our%20Euchre%20help">wenger317@gmail.com</a>
+  </div>
+</div></div></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="assets/img/icon-192.png" width="40" height="40" alt="" aria-hidden="true">Our Euchre</div>
+      <p>Euchre with friends, anywhere. Free for iPhone and iPad.<br>Made by Brandon Wenger.</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:wenger317@gmail.com">wenger317@gmail.com</a>
+    </nav>
+    <div class="fine">
+      <p>No ads. No tracking. No accounts. No data collected. This website sets no cookies and loads nothing from other sites.</p>
+      <p>Apple, App Store, iPhone, iPad, and Game Center are trademarks of Apple Inc. Our Euchre is an independent app and is not affiliated with or endorsed by Apple.</p>
+      <p>&copy; 2026 Brandon Wenger</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
