@@ -50,157 +50,41 @@
 <symbol id="club" viewbox="0 0 100 100"><circle cx="50" cy="29" r="21"></circle><circle cx="27" cy="63" r="21"></circle><circle cx="73" cy="63" r="21"></circle><path d="M43 55h14l9 40H34Z"></path></symbol>
 </defs></svg>
 <header class="site-header">
-<div class="wrap">
-<a class="brand" href="/spades/"><img alt="" aria-hidden="true" height="36" src="/assets/img/spades/icon-192.png" width="36"/>Our Spades</a>
-<nav aria-label="Main" class="nav">
-<a class="opt" href="/spades/#features">Features</a>
-<a class="opt" href="/spades/#how-to-play">How to play</a>
-<a class="opt" href="/spades/#faq">FAQ</a>
-<a class="opt" href="/home/">Our Games</a>
-<a href="/support.html">Support</a>
-</nav>
-</div>
+  <div class="wrap">
+    <a class="brand" href="/home/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
+    <nav class="nav" aria-label="Main">
+      <a class="opt" href="/spades/#features">Features</a>
+      <a class="opt" href="/spades/#how-to-play">How to play</a>
+      <a class="opt" href="/spades/#faq">FAQ</a>
+      <div class="games-launch-wrap">
+        <button type="button" class="games-launch" id="games-launch" aria-label="Open games menu" aria-expanded="false" aria-haspopup="true" aria-controls="games-panel">
+          <svg class="games-launch-dots" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="5" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="19" r="1.7" fill="currentColor"/>
+          </svg>
+        </button>
+        <div class="games-panel" id="games-panel" hidden role="dialog" aria-label="Games" tabindex="-1">
+          <a class="games-panel-home" href="/home/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
+          <ul class="games-panel-grid">
+            <li><a href="/euchre/"><img src="/assets/img/icon-192.png" width="48" height="48" alt=""><span>Euchre</span></a></li>
+            <li><a href="/spades/" aria-current="page"><img src="/assets/img/spades/icon-192.png" width="48" height="48" alt=""><span>Spades</span></a></li>
+            <li><a href="/pinochle/"><img src="/assets/img/pinochle/icon-192.png" width="48" height="48" alt=""><span>Pinochle</span></a></li>
+            <li><a href="/hearts/"><img src="/assets/img/hearts/icon-192.png" width="48" height="48" alt=""><span>Hearts</span></a></li>
+            <li><a href="/ginrummy/"><img src="/assets/img/ginrummy/icon-192.png" width="48" height="48" alt=""><span>Gin Rummy</span></a></li>
+            <li><a href="/crazyeights/"><img src="/assets/img/crazyeights/icon-192.png" width="48" height="48" alt=""><span>Crazy Eights</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <a href="/support.html">Support</a>
+    </nav>
+  </div>
 </header>
-<main id="main">
-<section class="hero" style="padding-bottom:0">
-<svg aria-hidden="true" class="suit" style="left:-30px;top:60px;width:160px;transform:rotate(-14deg)" viewbox="0 0 100 100"><use href="#spade"></use></svg><svg aria-hidden="true" class="suit" style="left:42%;top:30px;width:90px;transform:rotate(12deg)" viewbox="0 0 100 100"><use href="#heart"></use></svg><svg aria-hidden="true" class="suit" style="right:-20px;top:120px;width:150px;transform:rotate(10deg)" viewbox="0 0 100 100"><use href="#diamond"></use></svg><svg aria-hidden="true" class="suit" style="left:6%;bottom:90px;width:110px;transform:rotate(18deg)" viewbox="0 0 100 100"><use href="#club"></use></svg><svg aria-hidden="true" class="suit" style="right:30%;bottom:20px;width:70px;transform:rotate(-10deg)" viewbox="0 0 100 100"><use href="#heart"></use></svg>
-<div class="wrap">
-<div class="hero-copy">
-<img alt="Our Spades app icon" class="app-icon" height="92" src="/assets/img/spades/icon-256.webp" width="92"/>
-<h1>Spades with <span class="hl">friends</span>, anywhere.</h1>
-<p class="lede">The classic partner card game, made bright and friendly. Host a table, friends scan a code, and you're bidding in seconds. At the kitchen table, on a road trip, or across the country.</p>
-<div class="cta-row">
-<span class="soon-note">Coming soon to iPhone and iPad</span>
-<a class="btn btn-ghost" href="#how-to-play">How to play</a>
-</div>
-<ul aria-label="Highlights" class="chips">
-<li>Free</li><li>No ads</li><li>No accounts</li><li>No data collected</li>
-</ul>
-</div>
-</div>
-<svg aria-hidden="true" class="hero-wave" preserveaspectratio="none" style="fill:var(--paper);z-index:3" viewbox="0 0 1440 60"><path d="M0 60V28C240 -4 480 -4 720 22s480 30 720 -4V60Z"></path></svg>
-</section>
-<section aria-label="Privacy highlights" class="trust"><div class="wrap"><ul>
-<li><svg aria-hidden="true" viewbox="0 0 28 28"><rect class="bg" fill="#18a37c" height="28" rx="9" width="28"></rect><path d="M13 22l-8-8V5h9l8 8-9 9Z" stroke="#fff" stroke-linejoin="round" stroke-width="2"></path><circle cx="9" cy="9" fill="#fff" r="1.6"></circle></svg><span>Free to download.<br/>No purchases.</span></li>
-<li><svg aria-hidden="true" viewbox="0 0 28 28"><rect class="bg" fill="#ff7a1a" height="28" rx="9" width="28"></rect><circle cx="14" cy="14" r="8.5" stroke="#fff" stroke-width="2.2"></circle><path d="M8 20 20 8" stroke="#fff" stroke-linecap="round" stroke-width="2.2"></path></svg><span>No ads.<br/>Ever.</span></li>
-<li><svg aria-hidden="true" viewbox="0 0 28 28"><rect class="bg" fill="#2f7bff" height="28" rx="9" width="28"></rect><circle cx="14" cy="10" r="4" stroke="#fff" stroke-width="2"></circle><path d="M6 22c0-4 3.5-6 8-6s8 2 8 6" stroke="#fff" stroke-linecap="round" stroke-width="2"></path></svg><span>No accounts.<br/>Just a first name.</span></li>
-<li><svg aria-hidden="true" viewbox="0 0 28 28"><rect class="bg" fill="#5b3df5" height="28" rx="9" width="28"></rect><path d="M14 4 6 7v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V7l-8-3Z" stroke="#fff" stroke-linejoin="round" stroke-width="2"></path><path d="m10.5 14 2.5 2.5 4.5-5" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></svg><span>No data collected.<br/>No tracking.</span></li>
-</ul></div></section>
-<section id="features">
-<div class="wrap">
-<div class="sec-head center">
-<span class="eyebrow">Everything you need</span>
-<h2>Pull up a chair.</h2>
-<p class="lede">Real Spades rules, big friendly cards, and the easiest way to get a table of four going with people you know.</p>
-</div>
-<div class="features-grid">
-<article class="card"><div class="ico c-orange"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="7" rx="1.5" width="7" x="3" y="3"></rect><rect height="7" rx="1.5" width="7" x="14" y="3"></rect><rect height="7" rx="1.5" width="7" x="3" y="14"></rect><path d="M14 14h3v3h-3zM20 14v1M17 20h4M20 17v3"></path></svg></div><h3>Host in seconds</h3><p>Tap Host a Table and show the QR code. Friends scan it and sit right down. No usernames, just a first name.</p></article>
-<article class="card"><div class="ico c-green"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"></path><circle cx="12" cy="19" fill="#fff" r="1.4"></circle><path d="M2.5 9.5a14 14 0 0 1 19 0"></path></svg></div><h3>Play nearby, no internet</h3><p>Nearby tables use Bluetooth and Wi‑Fi between your devices, so it works at the lake house or on a road trip.</p></article>
-<article class="card"><div class="ico c-blue"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg></div><h3>Text with friends</h3><p>Start a table and text a short code. Friends type it in and sit down. Or invite your Game Center friends. Only people you invite can join.</p></article>
-<article class="card"><div class="ico c-purple"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="12" rx="2.5" width="12" x="6" y="6"></rect><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"></path><circle cx="10" cy="11" fill="#fff" r=".8"></circle><circle cx="14" cy="11" fill="#fff" r=".8"></circle><path d="M10 14.5h4"></path></svg></div><h3>Play solo any time</h3><p>Take on three computer levels, from friendly to tough. Short a player? A computer fills any empty seat.</p></article>
-<article class="card"><div class="ico c-red"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"></path></svg></div><h3>Friendly helpers</h3><p>A suggested bid while you learn, cards you can play lift up, and a short note when you have to follow suit or spades aren't broken yet.</p></article>
-<article class="card"><div class="ico c-orange"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6"></path></svg></div><h3>End‑of‑game awards</h3><p>Playful titles like Nil Hero, Spade Magnet, Set Master, and Bag Collector after every full game.</p></article>
-<article class="card"><div class="ico c-ink"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" transform="rotate(-10 9 12)" width="10" x="4" y="5"></rect><rect height="14" rx="2" transform="rotate(8 15 12)" width="10" x="10" y="5"></rect></svg></div><h3>Real Spades rules</h3><p>Partners, bidding with Nil, spades always trump, spades broken, bags, and the 10‑bag penalty. Play to 200, 300, or 500.</p></article>
-<article class="card"><div class="ico c-green"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"></path></svg></div><h3>Keep playing all night</h3><p>Play Again keeps your seats. A session scoreboard, your regulars, and rankings stay on your device.</p></article>
-</div>
-</div>
-</section>
-<section class="howto" id="how-to-play">
-<div class="wrap">
-<div class="sec-head center">
-<span class="eyebrow">New to Spades?</span>
-<h2>How to play, in a minute.</h2>
-<p class="lede">Spades is a trick‑taking game for four players in two teams. Partners sit across from each other. You bid what you can take, then go get it.</p>
-</div>
-<div class="rules">
-<div class="rule"><div class="n">1</div><h3>Deal</h3><p>Use all 52 cards. Everyone gets 13. The deal moves one seat to the left each hand.</p></div>
-<div class="rule"><div class="n">2</div><h3>Bid</h3><p>Starting left of the dealer, each player bids how many tricks they think they'll take. Partners' bids add up to the team's goal. Or bid Nil: zero tricks.</p></div>
-<div class="rule"><div class="n">3</div><h3>Win tricks</h3><p>Follow the suit that was led if you can. If you can't, you may play a spade, which beats every other suit. Spades can't be led until one has been played.</p></div>
-<div class="rule"><div class="n">4</div><h3>Score</h3><p>Make your bid for 10 points a trick, plus 1 for each extra trick. Miss it and lose 10 a trick. First team to 500 wins.</p></div>
-</div>
-<div class="trump">
-<h3>Spades are always trump</h3>
-<p>A spade beats any card of another suit. When two spades are played, the higher one wins. Otherwise the highest card of the suit that was led takes the trick. Cards rank Ace high down to 2.</p>
-<div aria-label="Spades beat other suits: Ace, King, Queen, Jack, 10, down to 2 of spades, then the suit that was led" class="cards-row has-tags" role="img">
-<div class="pc plain"><span class="c">A<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">Ace</span></div><div class="pc plain"><span class="c">K<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">King</span></div><div class="pc plain"><span class="c">Q<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">Queen</span></div><div class="pc plain"><span class="c">J<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">Jack</span></div><div class="pc plain"><span class="c">10<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">Ten</span></div><div class="pc plain"><span class="c">2<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#spade"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#spade"></use></svg><span class="tag">Two</span></div><div class="pc red plain"><span class="c">A<i><svg aria-hidden="true" class="s" fill="currentColor" height="14" viewbox="0 0 100 100" width="14"><use href="#heart"></use></svg></i></span><svg aria-hidden="true" fill="currentColor" viewbox="0 0 100 100" width="48%"><use href="#heart"></use></svg><span class="tag">Any Ace</span></div>
-</div>
-<p class="order-note">Even the 2 of spades beats the Ace of any other suit.</p>
-</div>
-<div class="score-table">
-<div class="score"><b>+10</b><span>Each trick your team bid, when you make it</span></div>
-<div class="score"><b>+1</b><span>Each extra trick (a bag)</span></div>
-<div class="score"><b>−10</b><span>Each trick bid, when you're set</span></div>
-<div class="score"><b>±100</b><span>Nil made, or Nil broken</span></div>
-</div>
-<div class="house">
-<div class="card"><h3>Bags</h3><p style="margin-top:.4em">Extra tricks add up. Every 10 bags costs your team 100 points, so don't take too many. It's on by default and easy to turn off.</p></div>
-<div class="card"><h3>Nil</h3><p style="margin-top:.4em">Think you can take no tricks at all? Bid Nil for 100 points. Your partner tries to cover you. Turn Nil off in the house rules if you like.</p></div>
-</div>
-<p class="more">The app also has a quick How to Play guide and a suggested bid while you learn.</p>
-</div>
-</section>
-<section class="private" id="privacy">
-<div class="wrap">
-<div>
-<span class="eyebrow">Private by design</span>
-<h2>Just the game. Nothing else.</h2>
-<p class="lede">Our Spades doesn't have a server, an account system, ads, or analytics. Your first name stays on your device and is shown only to the people at your table.</p>
-<p><a href="/privacy.html">Read the privacy policy</a></p>
-</div>
-<ul>
-<li><b>No data collected</b>We don't collect, sell, or share anything.</li>
-<li><b>Stays on your device</b>Your history, rankings, and awards live only on your device.</li>
-<li><b>Nearby is direct</b>Devices at your table connect directly with Bluetooth and Wi‑Fi.</li>
-<li><b>Online uses Game Center</b>Apple handles sign‑in and matching under its privacy policy.</li>
-</ul>
-</div>
-</section>
-<section id="faq">
-<div class="wrap">
-<div class="sec-head center">
-<span class="eyebrow">Questions</span>
-<h2>Good to know.</h2>
-</div>
-<div class="faq-list">
-<details><summary>Do I need internet to play with friends?</summary><div class="ans"><p>Not for nearby play. Tables in the same room connect with Bluetooth and Wi‑Fi directly between devices. Text with Friends and Game Center Friends need an internet connection.</p></div></details>
-<details><summary>Can I play with strangers?</summary><div class="ans"><p>No. Our Spades is for people you know. Friends join with a QR code, a short code you text them, or a Game Center invite. There's no random matchmaking.</p></div></details>
-<details><summary>What if we only have two or three people?</summary><div class="ans"><p>A computer player fills any empty seat, at the level the host picks.</p></div></details>
-<details><summary>Why can't my friend find my table?</summary><div class="ans"><p>Check these three things:</p><ul><li>In Settings, open Our Spades and make sure <strong>Local Network</strong> is turned on.</li><li>Make sure Wi‑Fi and Bluetooth are on, and the devices are close together.</li><li>Make sure everyone has the <strong>same version</strong> of Our Spades. Update from the App Store if needed.</li></ul></div></details>
-<details><summary>What are bags?</summary><div class="ans"><p>Any trick your team takes beyond its bid is a bag, worth 1 point. Every 10 bags costs 100 points. You can turn the penalty off in the house rules.</p></div></details>
-<details><summary>Can I play online with someone on the same Apple ID?</summary><div class="ans"><p>For nearby play, yes. Every device is its own player. For online play with Game Center, each player needs a different Game Center account, since one account can't match itself.</p></div></details>
-<details><summary>Is it really free? What does it collect?</summary><div class="ans"><p>It's free, with no ads and no in‑app purchases. It collects no data and needs no account. See the <a href="/privacy.html">privacy policy</a>.</p></div></details>
-<details><summary>Which devices does it work on?</summary><div class="ans"><p>iPhone and iPad.</p></div></details>
-</div>
-<p class="more">More help on the <a href="/support.html">support page</a>, or email <a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>.</p>
-</div>
-</section>
-<section class="final">
-<div class="wrap">
-<img alt="Our Spades app icon" class="app-icon" height="96" loading="lazy" src="/assets/img/spades/icon-256.webp" width="96"/>
-<h2>Deal me in.</h2>
-<p>Our Spades is coming soon to iPhone and iPad. Free, friendly, and ready for game night.</p>
-<div class="cta-row"><span class="soon-note">Coming soon to iPhone and iPad</span><a class="btn btn-ghost" href="/support.html">Get help</a></div>
-</div>
-</section>
-</main>
-<footer class="site-footer">
-<div class="wrap">
-<div>
-<div class="foot-brand"><img alt="" aria-hidden="true" height="40" src="/assets/img/spades/icon-192.png" width="40"/>Our Spades</div>
-<p>Spades with friends, anywhere. Free for iPhone and iPad.<br/>Part of the Our Games family.</p>
-</div>
-<nav aria-label="Footer" class="foot-links">
-<a href="/spades/">Home</a><a href="/home/">Our Games</a>
-<a href="/support.html">Support</a>
-<a href="/privacy.html">Privacy policy</a>
-<a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>
-</nav>
-<div class="fine">
-<p>No ads. No tracking. No accounts. No data collected. This website sets no cookies and loads nothing from other sites.</p>
-<p>Apple, App Store, iPhone, iPad, and Game Center are trademarks of Apple Inc. Our Spades is an independent app and is not affiliated with or endorsed by Apple.</p>
-<p>© 2026 Our Games</p>
-</div>
-</div>
-</footer>
-</body>
-</html>
+
+<script src="/assets/js/games-launch.js" defer></script>

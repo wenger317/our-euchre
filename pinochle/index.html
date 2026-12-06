@@ -37,148 +37,42 @@
 <symbol id="club" viewbox="0 0 100 100"><circle cx="50" cy="29" r="21"></circle><circle cx="27" cy="63" r="21"></circle><circle cx="73" cy="63" r="21"></circle><path d="M43 55h14l9 40H34Z"></path></symbol>
 </defs></svg>
 <header class="site-header">
-<div class="wrap">
-<a class="brand" href="/pinochle/"><img alt="" aria-hidden="true" height="36" src="/assets/img/pinochle/icon-192.png" width="36"/>Our Pinochle</a>
-<nav aria-label="Main" class="nav">
-<a class="opt" href="#features">Features</a>
-<a class="opt" href="#gallery">Gallery</a>
-<a class="opt" href="#how-to-play">How to play</a>
-<a class="opt" href="#faq">FAQ</a>
-<a class="opt" href="/home/">Our Games</a>
-<a href="/support.html">Support</a>
-</nav>
-</div>
+  <div class="wrap">
+    <a class="brand" href="/home/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
+    <nav class="nav" aria-label="Main">
+      <a class="opt" href="#features">Features</a>
+      <a class="opt" href="#gallery">Gallery</a>
+      <a class="opt" href="#how-to-play">How to play</a>
+      <a class="opt" href="#faq">FAQ</a>
+      <div class="games-launch-wrap">
+        <button type="button" class="games-launch" id="games-launch" aria-label="Open games menu" aria-expanded="false" aria-haspopup="true" aria-controls="games-panel">
+          <svg class="games-launch-dots" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="5" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="19" r="1.7" fill="currentColor"/>
+          </svg>
+        </button>
+        <div class="games-panel" id="games-panel" hidden role="dialog" aria-label="Games" tabindex="-1">
+          <a class="games-panel-home" href="/home/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
+          <ul class="games-panel-grid">
+            <li><a href="/euchre/"><img src="/assets/img/icon-192.png" width="48" height="48" alt=""><span>Euchre</span></a></li>
+            <li><a href="/spades/"><img src="/assets/img/spades/icon-192.png" width="48" height="48" alt=""><span>Spades</span></a></li>
+            <li><a href="/pinochle/" aria-current="page"><img src="/assets/img/pinochle/icon-192.png" width="48" height="48" alt=""><span>Pinochle</span></a></li>
+            <li><a href="/hearts/"><img src="/assets/img/hearts/icon-192.png" width="48" height="48" alt=""><span>Hearts</span></a></li>
+            <li><a href="/ginrummy/"><img src="/assets/img/ginrummy/icon-192.png" width="48" height="48" alt=""><span>Gin Rummy</span></a></li>
+            <li><a href="/crazyeights/"><img src="/assets/img/crazyeights/icon-192.png" width="48" height="48" alt=""><span>Crazy Eights</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <a href="/support.html">Support</a>
+    </nav>
+  </div>
 </header>
-<main id="main">
-<section class="hero" style="padding-bottom:0">
-<svg aria-hidden="true" class="suit" style="left:-30px;top:60px;width:160px;transform:rotate(-14deg)" viewbox="0 0 100 100"><use href="#spade"></use></svg><svg aria-hidden="true" class="suit" style="left:42%;top:30px;width:90px;transform:rotate(12deg)" viewbox="0 0 100 100"><use href="#diamond"></use></svg><svg aria-hidden="true" class="suit" style="right:-20px;top:120px;width:150px;transform:rotate(10deg)" viewbox="0 0 100 100"><use href="#heart"></use></svg><svg aria-hidden="true" class="suit" style="left:6%;bottom:90px;width:110px;transform:rotate(18deg)" viewbox="0 0 100 100"><use href="#club"></use></svg>
-<div class="wrap">
-<div class="hero-copy">
-<img alt="Our Pinochle app icon" class="app-icon" height="92" src="/assets/img/pinochle/icon-256.webp" width="92"/>
-<h1>Pinochle with <span class="hl">friends</span>, anywhere.</h1>
-<p class="lede">The family card game, made bright and friendly. Bid, pass with your partner, lay down your meld, and play. No cards to shuffle, no score pad to find.</p>
-<div class="cta-row">
-<span class="soon-note">Coming soon to iPhone and iPad</span>
-<a class="btn btn-ghost" href="#how-to-play">How to play</a>
-</div>
-<ul aria-label="Highlights" class="chips"><li>Free</li><li>No ads</li><li>No accounts</li><li>No data collected</li></ul>
-</div>
-<div class="hero-art">
-<div class="dev d1"><div class="phone"><img alt="Our Pinochle home screen with Play vs Computer, Host a Table, Join a Table, Text with Friends, and Game Center Friends" decoding="async" height="1564" loading="lazy" src="/assets/img/pinochle/phone-home.webp" width="720"/></div></div>
-<div class="dev d2 own-island"><div class="phone"><img alt="A Pinochle hand in progress on a green felt table" decoding="async" height="1564" loading="lazy" src="/assets/img/pinochle/phone-table.webp" width="720"/></div></div>
-</div>
-</div>
-<svg aria-hidden="true" class="hero-wave" preserveaspectratio="none" style="fill:var(--paper);z-index:3" viewbox="0 0 1440 60"><path d="M0 60V28C240 -4 480 -4 720 22s480 30 720 -4V60Z"></path></svg>
-</section>
-<section id="features">
-<div class="wrap">
-<div class="sec-head center">
-<span class="eyebrow">Everything you need</span>
-<h2>Pull up a chair.</h2>
-<p class="lede">Real partnership Pinochle, big friendly cards, and the easiest way to get four people playing.</p>
-</div>
-<div class="features-grid">
-<article class="card"><div class="ico c-orange"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="7" rx="1.5" width="7" x="3" y="3"></rect><rect height="7" rx="1.5" width="7" x="14" y="3"></rect><rect height="7" rx="1.5" width="7" x="3" y="14"></rect><path d="M14 14h3v3h-3zM20 14v1M14 20h1M18 20h3v-2"></path></svg></div><h3>Host in seconds</h3><p>Tap Host a Table and show the QR code. Friends nearby scan it and sit right down. No internet needed.</p></article>
-<article class="card"><div class="ico c-red"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 10h8"></path></svg></div><h3>Text with Friends</h3><p>Start a table and text a six-letter code. Friends type it in and join from anywhere.</p></article>
-<article class="card"><div class="ico c-purple"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="9" cy="8" r="3.2"></circle><path d="M3.5 19a5.5 5.5 0 0 1 11 0"></path><circle cx="17" cy="9" r="2.4"></circle><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"></path></svg></div><h3>Game Center Friends</h3><p>Invite the friends you already play with. Only people you invite, never strangers.</p></article>
-<article class="card"><div class="ico c-green"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="12" rx="2.5" width="12" x="6" y="6"></rect><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"></path></svg></div><h3>Computer fills the seats</h3><p>Two of you? Three? Friendly computer players take any empty seat, or play a whole game solo.</p></article>
-<article class="card"><div class="ico c-gold"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="15" rx="2" width="10" x="3" y="4"></rect><rect height="15" rx="2" width="10" x="11" y="6"></rect><path d="M14.5 13.5l1.5-2 1.5 2-1.5 2z"></path></svg></div><h3>Meld counted for you</h3><p>Runs, marriages, pinochles, and arounds are found and scored automatically.</p></article>
-<article class="card"><div class="ico c-blue"><svg aria-hidden="true" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 9h13l-3-3M20 15H7l3 3"></path></svg></div><h3>Pass with your partner</h3><p>The bid winner's partner passes three cards, then three come back, just like at the kitchen table.</p></article>
-</div>
-</div>
-</section>
-<section class="gallery" id="gallery">
-<div class="wrap"><div class="sec-head center"><span class="eyebrow">Take a look</span><h2>Bright, clear, and easy to read.</h2></div></div>
-<div aria-label="App screenshots, scroll sideways" class="rail" role="group" tabindex="0">
-<figure><div class="dev"><div class="phone"><img alt="Home screen" height="1564" loading="lazy" src="/assets/img/pinochle/phone-home.webp" width="720"/></div></div><figcaption><b>Start in a tap</b>Computer, nearby, or text a code</figcaption></figure>
-<figure><div class="dev"><div class="phone"><img alt="The bidding panel with Pass and Bid buttons" height="1564" loading="lazy" src="/assets/img/pinochle/phone-bidding.webp" width="720"/></div></div><figcaption><b>Bidding</b>See your best meld before you bid</figcaption></figure>
-<figure><div class="dev"><div class="phone"><img alt="Every player's meld and the team totals" height="1564" loading="lazy" src="/assets/img/pinochle/phone-meld.webp" width="720"/></div></div><figcaption><b>Meld</b>Counted and shown for everyone</figcaption></figure>
-<figure><div class="dev own-island"><div class="phone"><img alt="A trick in progress" height="1564" loading="lazy" src="/assets/img/pinochle/phone-table.webp" width="720"/></div></div><figcaption><b>The table</b>Cards you can play lift up</figcaption></figure>
 
-<figure><div class="dev"><div class="phone"><img alt="A hosted table with a QR code and seats" height="1564" loading="lazy" src="/assets/img/pinochle/phone-host.webp" width="720"/></div></div><figcaption><b>Invite friends</b>Scan the code and sit down</figcaption></figure>
-</div>
-</section>
-<section class="howto" id="how-to-play">
-<div class="wrap">
-<div class="sec-head center">
-<span class="eyebrow">New to Pinochle?</span>
-<h2>How to play, in a minute.</h2>
-<p class="lede">Four players in two teams. Partners sit across from each other. The deck is 48 cards: two each of 9, J, Q, K, 10, and A in every suit.</p>
-</div>
-<div class="rules">
-<div class="rule"><div class="n">1</div><h3>Bid</h3><p>Everyone gets 12 cards. Bid how many points your team will make. Lowest bid is 20. If everyone passes, the dealer takes it at 20.</p></div>
-<div class="rule"><div class="n">2</div><h3>Trump and pass</h3><p>The high bidder names trump. Their partner passes them 3 cards, and the bidder passes 3 back.</p></div>
-<div class="rule"><div class="n">3</div><h3>Meld</h3><p>Lay down card groups for points. Your team's meld only counts if you win at least one trick.</p></div>
-<div class="rule"><div class="n">4</div><h3>Play and count</h3><p>Follow suit and win the trick if you can, or trump in. Every A, 10, and K is a point, plus 1 for the last trick. Make your bid or lose it. First to 150 wins.</p></div>
-</div>
-<div aria-label="Meld values" class="meld-table" role="table">
-<div class="score"><b>15</b><span>Run: A 10 K Q J of trump</span></div>
-<div class="score"><b>4</b><span>Royal marriage: K Q of trump</span></div>
-<div class="score"><b>2</b><span>Marriage: K Q of another suit</span></div>
-<div class="score"><b>4</b><span>Pinochle: Q♠ and J♦</span></div>
-<div class="score"><b>30</b><span>Double pinochle</span></div>
-<div class="score"><b>1</b><span>Dix: 9 of trump</span></div>
-<div class="score"><b>10</b><span>Aces around (one of each suit)</span></div>
-<div class="score"><b>8</b><span>Kings around</span></div>
-<div class="score"><b>6</b><span>Queens around</span></div>
-<div class="score"><b>4</b><span>Jacks around</span></div>
-</div>
-<p class="more">Cards rank A, 10, K, Q, J, 9. When two identical cards are played, the first one wins.</p>
-</div>
-</section>
-<section class="private" id="privacy">
-<div class="wrap">
-<div>
-<span class="eyebrow">Private by design</span>
-<h2>Just the game. Nothing else.</h2>
-<p class="lede">Our Pinochle has no server, no accounts, no ads, and no analytics. Your first name stays on your device and is shown only to the people at your table.</p>
-</div>
-<ul>
-<li><b>No data collected</b>We don't collect, sell, or share anything.</li>
-<li><b>Nearby is direct</b>Devices at your table connect directly with Bluetooth and Wi‑Fi.</li>
-<li><b>Online uses Game Center</b>Apple handles sign‑in and matching under its privacy policy.</li>
-</ul>
-</div>
-</section>
-<section id="faq">
-<div class="wrap">
-<div class="sec-head center"><span class="eyebrow">Questions</span><h2>Good to know.</h2></div>
-<div class="faq-list">
-<details><summary>Can I play with fewer than four people?</summary><div class="ans"><p>Yes. Computer players fill any empty seat, so two or three friends can play, or you can play alone.</p></div></details>
-<details><summary>Can strangers join my table?</summary><div class="ans"><p>No. There is no quick match. Only people who scan your code, type your table code, or get your Game Center invite can join.</p></div></details>
-<details><summary>Which Pinochle rules does it use?</summary><div class="ans"><p>Four-player partnership Pinochle with a single 48-card deck, bidding from 20, three cards passed each way, and a game to 150 using simple point counting. See How to play above.</p></div></details>
-<details><summary>Is it really free?</summary><div class="ans"><p>Yes. No ads, no in‑app purchases, no account, and no data collected.</p></div></details>
-</div>
-<p class="more">More help: <a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>.</p>
-</div>
-</section>
-<section class="final">
-<div class="wrap">
-<img alt="Our Pinochle app icon" class="app-icon" height="96" loading="lazy" src="/assets/img/pinochle/icon-256.webp" width="96"/>
-<h2>Deal me in.</h2>
-<p>Our Pinochle is coming soon to iPhone and iPad. Free, friendly, and ready for game night.</p>
-<div class="cta-row"><span class="soon-note">Coming soon to iPhone and iPad</span></div>
-</div>
-</section>
-</main>
-<footer class="site-footer">
-<div class="wrap">
-<div>
-<div class="foot-brand"><img alt="" aria-hidden="true" height="40" src="/assets/img/pinochle/icon-192.png" width="40"/>Our Pinochle</div>
-<p>Pinochle with friends, anywhere. Free for iPhone and iPad.<br/>Made by Our Games.</p>
-</div>
-<nav aria-label="Footer" class="foot-links">
-<a href="/home/">Our Games</a>
-<a href="/support.html">Support</a>
-<a href="/privacy.html">Privacy policy</a>
-<a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>
-</nav>
-<div class="fine">
-<p>No ads. No tracking. No accounts. No data collected. This website sets no cookies and loads nothing from other sites.</p>
-<p>Apple, App Store, iPhone, iPad, and Game Center are trademarks of Apple Inc. Our Pinochle is an independent app and is not affiliated with or endorsed by Apple.</p>
-<p>© 2026 Our Games</p>
-</div>
-</div>
-</footer>
-</body>
-</html>
+<script src="/assets/js/games-launch.js" defer></script>
