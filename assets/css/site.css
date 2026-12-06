@@ -323,7 +323,6 @@ table.perm th{font-family:var(--display);font-weight:600;color:var(--ink);font-s
 @media (max-width:560px){
   .brand-mark{width:32px;height:32px;border-radius:8px}
   .brand-mark svg{width:20px;height:20px}
-  .games-panel{position:fixed;top:68px;right:12px;left:auto;z-index:60}
 }
 @media (prefers-color-scheme:dark){
   .games-panel{background:#1c1845;color:#fff;box-shadow:0 16px 40px -12px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.1)}
