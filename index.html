@@ -3,282 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Our Euchre: Euchre with friends, anywhere</title>
-<meta name="description" content="Our Euchre is a bright, friendly Euchre card game for iPhone and iPad. Host a table, play nearby or online, or take on the computer. Free, no ads, no accounts, no data collected.">
+<title>Our Games: easy games with people you know</title>
+<meta name="description" content="Our Games is a family of easy games to play with people you know. No physical cards needed. Start with Our Euchre.">
 <meta name="theme-color" content="#4a2fe6">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://ourgamesapp.com/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<!-- AT LAUNCH: remove the comment markers to show Apple's Smart App Banner in Safari.
-<meta name="apple-itunes-app" content="app-id=6842984771">
--->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Our Euchre">
-<meta property="og:title" content="Our Euchre: Euchre with friends, anywhere">
-<meta property="og:description" content="Our Euchre is a bright, friendly Euchre card game for iPhone and iPad. Host a table, play nearby or online, or take on the computer. Free, no ads, no accounts, no data collected.">
+<meta property="og:site_name" content="Our Games">
+<meta property="og:title" content="Our Games: easy games with people you know">
+<meta property="og:description" content="Easy games to play with people you know. No physical cards needed.">
 <meta property="og:url" content="https://ourgamesapp.com/">
 <meta property="og:image" content="https://ourgamesapp.com/assets/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Our Euchre app icon and screenshots on a bright purple background">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Our Euchre: Euchre with friends, anywhere">
-<meta name="twitter:description" content="Our Euchre is a bright, friendly Euchre card game for iPhone and iPad. Host a table, play nearby or online, or take on the computer. Free, no ads, no accounts, no data collected.">
+<meta name="twitter:title" content="Our Games: easy games with people you know">
+<meta name="twitter:description" content="Easy games to play with people you know. No physical cards needed.">
 <meta name="twitter:image" content="https://ourgamesapp.com/assets/img/share.png">
-<link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
-<script src="assets/js/site.js" defer></script>
+<link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+/* Brand home page only. A tile with data-live="false" stays hidden. All six games are live as site pages. */
+.tile[data-live="false"]{display:none}
+
+.brand-mark{width:36px;height:36px;border-radius:9px;background:linear-gradient(165deg,#7b5cff,#2a79ff);display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.brand-mark svg{width:22px;height:22px}
+.hero-home{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1100px 600px at 80% 10%,#7b5cff 0%,rgba(123,92,255,0) 60%),linear-gradient(165deg,#4a2fe6 0%,#3a3df0 45%,#2a79ff 100%);padding:clamp(56px,8vw,110px) 0 0;text-align:center}
+.hero-home .suit{position:absolute;opacity:.09;fill:#fff;pointer-events:none}
+.hero-home .wrap{position:relative}
+.hero-home .brand-mark.lg{width:92px;height:92px;border-radius:22px;margin:0 auto 22px;box-shadow:0 12px 30px -8px rgba(0,0,0,.5),0 0 0 3px rgba(255,255,255,.25)}
+.hero-home .brand-mark.lg svg{width:56px;height:56px}
+.hero-home h1{font-size:clamp(2.6rem,6.4vw,4.6rem);font-weight:700;margin-bottom:.35em;text-shadow:0 4px 0 rgba(30,10,120,.35)}
+.hero-home .lede{color:rgba(255,255,255,.92);margin:0 auto 1.4rem}
+.hero-home .hero-wave{display:block;width:100%;height:60px;margin-top:clamp(36px,6vw,72px);fill:var(--paper)}
+
+.games-sec{padding:clamp(36px,6vw,72px) 0 clamp(64px,8vw,104px)}
+.games{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.tile{width:min(100%,320px);background:#fff;border-radius:var(--radius);padding:28px 26px 24px;box-shadow:var(--shadow);border:1px solid var(--line);text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:flex-start;transition:transform .15s,box-shadow .15s}
+a.tile:hover{transform:translateY(-3px);box-shadow:0 22px 44px -18px rgba(40,22,140,.45)}
+.tile h2{font-size:1.55rem;margin:16px 0 .35em;color:var(--ink)}
+.tile p{margin:0 0 1.1em;color:var(--ink-soft);font-size:1rem;line-height:1.5;flex:1}
+.tile-art{width:64px;height:64px;border-radius:16px;overflow:hidden;box-shadow:0 2px 6px rgba(20,10,60,.18);flex:none}
+.tile-art img{width:64px;height:64px;display:block}
+.tile-cta{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--purple-d)}
+.tile-cta.soon{color:var(--muted);font-weight:600}
+
+@media (prefers-color-scheme:dark){
+  .tile{background:#1c1845}
+  .tile h2{color:#fff}
+  .tile-cta{color:#b9a8ff}
+  .tile-cta.soon{color:var(--muted)}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<symbol id="spade" viewBox="0 0 100 100"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></symbol>
-<symbol id="heart" viewBox="0 0 100 100"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></symbol>
-<symbol id="diamond" viewBox="0 0 100 100"><path d="M50 4 90 50 50 96 10 50Z"/></symbol>
-<symbol id="club" viewBox="0 0 100 100"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></symbol>
-</defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="spade" viewBox="0 0 100 100"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 100 100"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></symbol>
+    <symbol id="diamond" viewBox="0 0 100 100"><path d="M50 4 90 50 50 96 10 50Z"/></symbol>
+    <symbol id="club" viewBox="0 0 100 100"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></symbol>
+    <symbol id="mark" viewBox="0 0 64 64"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></symbol>
+  </defs>
+</svg>
+
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="36" height="36" alt="" aria-hidden="true">Our Euchre</a>
+    <a class="brand" href="/" aria-current="page"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
     <nav class="nav" aria-label="Main">
-      <a class="opt" href="#features">Features</a>
-      <a class="opt" href="#table-mode">Table mode</a>
-      <a class="opt" href="#gallery">Gallery</a>
-      <a class="opt" href="#how-to-play">How to play</a>
-      <a class="opt" href="#faq">FAQ</a>
-      <a href="support.html">Support</a>
-      <a class="pill is-soon" data-store aria-disabled="true">Coming soon</a>
+      <a href="/support.html">Support</a>
+      <div class="games-launch-wrap">
+        <button type="button" class="games-launch" id="games-launch" aria-label="Open games menu" aria-expanded="false" aria-haspopup="true" aria-controls="games-panel">
+          <svg class="games-launch-dots" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="5" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="5" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="12" r="1.7" fill="currentColor"/>
+            <circle cx="5" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="12" cy="19" r="1.7" fill="currentColor"/>
+            <circle cx="19" cy="19" r="1.7" fill="currentColor"/>
+          </svg>
+        </button>
+        <div class="games-panel" id="games-panel" hidden role="dialog" aria-label="Games" tabindex="-1">
+          <a class="games-panel-home" href="/" aria-current="page"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g fill="#fff" transform="translate(6 6) scale(0.22)"><path d="M50 6C50 6 10 38 10 62a20 20 0 0 0 33 15c-1 8-4 14-9 17h32c-5-3-8-9-9-17a20 20 0 0 0 33-15C90 38 50 6 50 6Z"/></g><g fill="#fff" transform="translate(36 6) scale(0.22)"><path d="M50 91C20 67 6 50 6 33 6 19 17 9 30 9c9 0 16 5 20 13 4-8 11-13 20-13 13 0 24 10 24 24 0 17-14 34-44 58Z"/></g><g fill="#fff" transform="translate(6 36) scale(0.22)"><path d="M50 4 90 50 50 96 10 50Z"/></g><g fill="#fff" transform="translate(36 36) scale(0.22)"><circle cx="50" cy="29" r="21"/><circle cx="27" cy="63" r="21"/><circle cx="73" cy="63" r="21"/><path d="M43 55h14l9 40H34Z"/></g></svg></span>Our Games</a>
+          <ul class="games-panel-grid">
+            <li><a href="/euchre/"><img src="/assets/img/icon-192.png" width="48" height="48" alt=""><span>Euchre</span></a></li>
+            <li><a href="/spades/"><img src="/assets/img/spades/icon-192.png" width="48" height="48" alt=""><span>Spades</span></a></li>
+            <li><a href="/pinochle/"><img src="/assets/img/pinochle/icon-192.png" width="48" height="48" alt=""><span>Pinochle</span></a></li>
+            <li><a href="/hearts/"><img src="/assets/img/hearts/icon-192.png" width="48" height="48" alt=""><span>Hearts</span></a></li>
+            <li><a href="/ginrummy/"><img src="/assets/img/ginrummy/icon-192.png" width="48" height="48" alt=""><span>Gin Rummy</span></a></li>
+            <li><a href="/crazyeights/"><img src="/assets/img/crazyeights/icon-192.png" width="48" height="48" alt=""><span>Crazy Eights</span></a></li>
+          </ul>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
+
 <main id="main">
-<section class="hero" style="padding-bottom:0">
-  <svg class="suit" style="left:-30px;top:60px;width:160px;transform:rotate(-14deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#spade"/></svg><svg class="suit" style="left:42%;top:30px;width:90px;transform:rotate(12deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#heart"/></svg><svg class="suit" style="right:-20px;top:120px;width:150px;transform:rotate(10deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#diamond"/></svg><svg class="suit" style="left:6%;bottom:90px;width:110px;transform:rotate(18deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#club"/></svg><svg class="suit" style="right:30%;bottom:20px;width:70px;transform:rotate(-10deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#heart"/></svg>
+<section class="hero-home">
+  <svg class="suit" style="left:-30px;top:60px;width:160px;transform:rotate(-14deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#spade"/></svg>
+  <svg class="suit" style="left:42%;top:30px;width:90px;transform:rotate(12deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#heart"/></svg>
+  <svg class="suit" style="right:-20px;top:120px;width:150px;transform:rotate(10deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#diamond"/></svg>
+  <svg class="suit" style="left:8%;bottom:70px;width:110px;transform:rotate(18deg)" viewBox="0 0 100 100" aria-hidden="true"><use href="#club"/></svg>
   <div class="wrap">
-    <div class="hero-copy">
-      <img class="app-icon" src="assets/img/icon-256.webp" width="92" height="92" alt="Our Euchre app icon">
-      <h1>Euchre with <span class="hl">friends</span>, anywhere.</h1>
-      <p class="lede">The classic Midwest card game, made bright and friendly. Host a table, friends scan a code, and you're playing in seconds. At the kitchen table, at the lake house, or across the country.</p>
-      <div class="cta-row">
-        <a class="btn btn-store is-soon" data-store aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3.4" fill="#5b3df5"/><use href="#spade" x="8" y="7" width="8" height="8" fill="#fff"/><rect x="10" y="18.2" width="4" height="1.2" rx=".6" fill="#fff" opacity=".8"/></svg><span><small>Coming soon to the</small><strong>App Store</strong></span></a>
-        <a class="btn btn-ghost" href="#how-to-play">How to play</a>
-      </div>
-      <ul class="chips" aria-label="Highlights">
-        <li>Free</li><li>No ads</li><li>No accounts</li><li>No data collected</li>
-      </ul>
-    </div>
-    <div class="hero-art" aria-hidden="false">
-      <div class="dev d1" ><div class="phone"><img src="assets/img/phone-play-together.webp" width="720" height="1564" alt="Our Euchre home screen with buttons to play against the computer, host a table, join a table, and play online" loading="lazy" decoding="async"></div></div>
-      <div class="dev d2 own-island" ><div class="phone"><img src="assets/img/phone-the-table.webp" width="720" height="1564" alt="A Euchre hand in progress with the score, trump, and the played cards on a green felt table" loading="lazy" decoding="async"></div></div>
-    </div>
+    <div class="brand-mark lg" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#mark"/></svg></div>
+    <h1>Our Games</h1>
+    <p class="lede">Easy games to play with people you know. No physical cards needed.</p>
   </div>
-  <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="fill:var(--paper);z-index:3"><path d="M0 60V28C240 -4 480 -4 720 22s480 30 720 -4V60Z"/></svg>
+  <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V28C240 -4 480 -4 720 22s480 30 720 -4V60Z"/></svg>
 </section>
 
-<section class="trust" aria-label="Privacy highlights"><div class="wrap"><ul>
-  <li><svg viewBox="0 0 28 28" aria-hidden="true"><rect class="bg" width="28" height="28" rx="9" fill="#18a37c"/><path d="M13 22l-8-8V5h9l8 8-9 9Z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="9" cy="9" r="1.6" fill="#fff"/></svg><span>Free to download.<br>No purchases.</span></li>
-  <li><svg viewBox="0 0 28 28" aria-hidden="true"><rect class="bg" width="28" height="28" rx="9" fill="#ff7a1a"/><circle cx="14" cy="14" r="8.5" stroke="#fff" stroke-width="2.2"/><path d="M8 20 20 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg><span>No ads.<br>Ever.</span></li>
-  <li><svg viewBox="0 0 28 28" aria-hidden="true"><rect class="bg" width="28" height="28" rx="9" fill="#2f7bff"/><circle cx="14" cy="10" r="4" stroke="#fff" stroke-width="2"/><path d="M6 22c0-4 3.5-6 8-6s8 2 8 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>No accounts.<br>Just a first name.</span></li>
-  <li><svg viewBox="0 0 28 28" aria-hidden="true"><rect class="bg" width="28" height="28" rx="9" fill="#5b3df5"/><path d="M14 4 6 7v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V7l-8-3Z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="m10.5 14 2.5 2.5 4.5-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>No data collected.<br>No tracking.</span></li>
-</ul></div></section>
-
-<section id="features">
+<section class="games-sec">
   <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow">Everything you need</span>
-      <h2>Pull up a chair.</h2>
-      <p class="lede">Real Euchre rules, big friendly cards, and the easiest way to get a table of four going.</p>
-    </div>
-    <div class="features-grid">
-      <article class="card"><div class="ico c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v1M17 20h4M20 17v3"/></svg></div><h3>Host in seconds</h3><p>Tap Host a Table and show the QR code. Friends scan it and sit right down. No usernames, just a first name.</p></article>
-      <article class="card"><div class="ico c-green"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1.4" fill="#fff"/><path d="M2.5 9.5a14 14 0 0 1 19 0"/></svg></div><h3>Play nearby, no internet</h3><p>Nearby tables use Bluetooth and Wi&#8209;Fi between your devices, so it works at the lake house or on a road trip.</p></article>
-      <article class="card"><div class="ico c-blue"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3>Play online</h3><p>Text friends a table code, or invite your Game Center friends.</p></article>
-      <article class="card"><div class="ico c-purple"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/><circle cx="10" cy="11" r=".8" fill="#fff"/><circle cx="14" cy="11" r=".8" fill="#fff"/><path d="M10 14.5h4"/></svg></div><h3>Play solo any time</h3><p>Take on three computer levels, from friendly to tough. Short a player? A computer partner fills any empty seat.</p></article>
-      <article class="card"><div class="ico c-gold"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="13" height="16" rx="2"/><rect x="14" y="10" width="7.5" height="11" rx="1.8" fill="rgba(0,0,0,.001)"/><path d="M17.7 18.5h.1"/></svg></div><h3>Table mode</h3><p>Turn a tablet into a shared table that shows every card played, while each player holds their hand on their own phone. <a href="#table-mode">See how it works</a>.</p></article>
-      <article class="card"><div class="ico c-red"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></svg></div><h3>Friendly helpers</h3><p>Optional hints for new players, plus auto&#8209;play for your last card or only legal card. Both are easy to switch off.</p></article>
-      <article class="card"><div class="ico c-orange"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6"/></svg></div><h3>End&#8209;of&#8209;game awards</h3><p>Playful titles like Clutch, Trump Magnet, Euchre Master, and Most Nines and Tens (for the unluckiest dealt hand).</p></article>
-      <article class="card"><div class="ico c-ink"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="10" height="14" rx="2" transform="rotate(-10 9 12)"/><rect x="10" y="5" width="10" height="14" rx="2" transform="rotate(8 15 12)"/></svg></div><h3>Real Euchre rules</h3><p>Right and left bowers, ordering up, going alone, and stick the dealer. Play to 5, 7, 10, 11, or 15 points.</p></article>
-      <article class="card"><div class="ico c-green"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Keep playing all night</h3><p>Play Again keeps your seats. A session scoreboard, your regulars, and rankings stay on your device.</p></article>
-    </div>
-  </div>
-</section>
+    <div class="games">
+      <a class="tile" data-live="true" href="/euchre/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Euchre</h2>
+        <p>Partners, trump, and a friendly table.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
 
-<section class="table-mode" id="table-mode">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">New way to play</span>
-      <h2>Table mode: the whole table, in the middle of the table.</h2>
-      <p class="lede">Lay an iPad or iPhone flat in the middle. It shows the cards as they're played, the score, trump, and whose turn it is. Everyone else plays from their own phone, like holding a real hand.</p>
-      <ol class="steps">
-        <li><div><strong>Pick a table device</strong><span>Open a lobby and choose Be the Table on a tablet or spare phone.</span></div></li>
-        <li><div><strong>Everyone joins on their phone</strong><span>Scan the QR code, or tap the table under Tables Nearby.</span></div></li>
-        <li><div><strong>Turn your phone sideways</strong><span>Your cards fill the screen. Your phone buzzes when it's your turn, and the cards you can play lift up.</span></div></li>
-      </ol>
-      <div class="tm-notes"><span>Partner and Opponent labels</span><span>Team colors: Us blue, Them orange</span><span>Kitty shown after each hand</span></div>
-    </div>
-    <div class="tm-art">
-      <div class="tablet-w"><div class="dev"><div class="tablet"><img src="assets/img/ipad-table.webp" width="1000" height="1333" alt="An iPad acting as the shared table, showing the played cards, the score, trump, and each player's seat" loading="lazy" decoding="async"></div></div></div>
-      <div class="ph-a"><div class="dev "><div class="phone land"><img src="assets/img/land-hand-turn.webp" width="1400" height="644" alt="A phone held sideways showing a player's hand with the prompt Your turn, follow spades" loading="lazy" decoding="async"></div></div></div>
-      <div class="ph-b"><div class="dev "><div class="phone land"><img src="assets/img/land-hand-lifted.webp" width="1400" height="644" alt="A phone held sideways with the playable cards lifted up" loading="lazy" decoding="async"></div></div></div>
-    </div>
-  </div>
-</section>
+      <a class="tile" data-live="true" href="/spades/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/spades/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Spades</h2>
+        <p>Bid with your partner and take the tricks.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
 
-<section class="gallery" id="gallery">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow">Take a look</span>
-      <h2>Bright, clear, and easy to read.</h2>
-      <p class="lede">Big cards, a clear scoreboard, and a short hint of who's winning the trick. Swipe to see more.</p>
-    </div>
-  </div>
-  <div class="rail" tabindex="0" role="group" aria-label="App screenshots, scroll sideways">
-    <figure><div class="dev " ><div class="phone"><img src="assets/img/phone-play-together.webp" width="720" height="1564" alt="Home screen with Play vs Computer, Host a Table, Join a Table, and Play Online" loading="lazy" decoding="async"></div></div><figcaption><b>Start in a tap</b>Play the computer, host, join, or go online</figcaption></figure>
-    <figure><div class="dev  own-island" ><div class="phone"><img src="assets/img/phone-the-table.webp" width="720" height="1564" alt="A hand in progress on a green felt table" loading="lazy" decoding="async"></div></div><figcaption><b>The table</b>Score, trump, and the cards in play</figcaption></figure>
-    <figure><div class="dev " ><div class="phone"><img src="assets/img/phone-bidding.webp" width="720" height="1564" alt="The bidding screen asking Make Hearts trump with Pass and Order Up buttons" loading="lazy" decoding="async"></div></div><figcaption><b>Bidding</b>Order it up, pass, or go alone</figcaption></figure>
-    <figure><div class="dev " ><div class="phone"><img src="assets/img/phone-hand-won.webp" width="720" height="1564" alt="A Made It screen showing the hand result and the kitty" loading="lazy" decoding="async"></div></div><figcaption><b>Hand results</b>See the score and the kitty</figcaption></figure>
-    <figure><div class="dev " ><div class="phone"><img src="assets/img/phone-awards.webp" width="720" height="1564" alt="The Game 3 Awards screen with playful award titles" loading="lazy" decoding="async"></div></div><figcaption><b>Awards</b>Playful titles after every full game</figcaption></figure>
-    <figure><div class="dev " ><div class="phone"><img src="assets/img/phone-invite-friends.webp" width="720" height="1564" alt="A table lobby with a QR code to scan and the seats around the table" loading="lazy" decoding="async"></div></div><figcaption><b>Invite friends</b>Scan the code and sit down</figcaption></figure>
-  </div>
-  <div class="wrap">
-    <h3 class="sub-h center">Sideways for table mode</h3>
-    <p class="lede center" style="margin-inline:auto;text-align:center">Hold your phone sideways and your cards fill the screen.</p>
-    <div class="land-row">
-      <figure><div class="dev "><div class="phone land"><img src="assets/img/land-hand-turn.webp" width="1400" height="644" alt="Landscape hand view with Your turn banner" loading="lazy" decoding="async"></div></div><figcaption><b>Your turn</b>Your phone buzzes, so you never miss it</figcaption></figure>
-      <figure><div class="dev "><div class="phone land"><img src="assets/img/land-hand-bidding.webp" width="1400" height="644" alt="Landscape hand view showing the Make Hearts trump bidding card" loading="lazy" decoding="async"></div></div><figcaption><b>Call trump</b>Partner and Opponent names come first</figcaption></figure>
-      <figure><div class="dev "><div class="phone land"><img src="assets/img/land-table-kitty.webp" width="1400" height="644" alt="The table screen showing the hand result and the kitty cards" loading="lazy" decoding="async"></div></div><figcaption><b>The kitty</b>See what was turned down after each hand</figcaption></figure>
-    </div>
-  </div>
-</section>
+      <a class="tile" data-live="true" href="/pinochle/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/pinochle/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Pinochle</h2>
+        <p>Meld, bid, and play with a partner.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
 
-<section class="ipad-band">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">iPhone and iPad</span>
-      <h2>Made for the big screen too.</h2>
-      <p class="lede">On iPad the cards, scoreboard, and awards stretch out so everyone around the room can see. It also makes a great shared table.</p>
-    </div>
-    <div class="ipad-pair">
-      <div class="dev"><div class="tablet"><img src="assets/img/ipad-home.webp" width="1000" height="1333" alt="Our Euchre home screen on iPad" loading="lazy" decoding="async"></div></div>
-      <div class="dev"><div class="tablet"><img src="assets/img/ipad-awards.webp" width="1000" height="1333" alt="Game awards on iPad" loading="lazy" decoding="async"></div></div>
-    </div>
-  </div>
-</section>
+      <a class="tile" data-live="true" href="/hearts/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/hearts/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Hearts</h2>
+        <p>Dodge the hearts, and watch the queen.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
 
-<section class="howto" id="how-to-play">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow">New to Euchre?</span>
-      <h2>How to play, in a minute.</h2>
-      <p class="lede">Euchre is a trick&#8209;taking game for four players in two teams. Partners sit across from each other. It's easy to learn and hard to put down.</p>
-    </div>
-    <div class="rules">
-      <div class="rule"><div class="n">1</div><h3>Deal</h3><p>Use the 24 cards from 9 to Ace. Everyone gets five cards. One card is turned face up. Its suit might become trump.</p></div>
-      <div class="rule"><div class="n">2</div><h3>Call trump</h3><p>Starting left of the dealer, each player can pass or order up the turned card's suit. If all pass, a second round lets you name any other suit.</p></div>
-      <div class="rule"><div class="n">3</div><h3>Win tricks</h3><p>Play five tricks. You must follow the suit that was led if you can. The highest trump wins, or the highest card of the suit led.</p></div>
-      <div class="rule"><div class="n">4</div><h3>Score</h3><p>The team that called trump needs three of five tricks. Miss it and you're euchred. First team to the game total wins.</p></div>
-    </div>
+      <a class="tile" data-live="true" href="/ginrummy/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/ginrummy/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Gin Rummy</h2>
+        <p>Build your sets and go out first.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
 
-    <div class="trump">
-      <h3>Trump order: the Jacks are the boss</h3>
-      <p>When Hearts is trump, the Jack of Hearts is the <strong>Right Bower</strong>, the highest card. The Jack of Diamonds, the other red Jack, becomes the <strong>Left Bower</strong>, and counts as a Heart. Then it's Ace down to 9.</p>
-      <div class="cards-row has-tags" role="img" aria-label="Trump order when hearts is trump: Jack of hearts, Jack of diamonds, Ace, King, Queen, 10, and 9 of hearts">
-        <div class="pc red bower"><span class="c">J<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">Right Bower</span></div>
-        <div class="pc red bower"><span class="c">J<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#diamond"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#diamond"/></svg><span class="tag">Left Bower</span></div>
-        <div class="pc red plain"><span class="c">A<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">Ace</span></div>
-        <div class="pc red plain"><span class="c">K<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">King</span></div>
-        <div class="pc red plain"><span class="c">Q<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">Queen</span></div>
-        <div class="pc red plain"><span class="c">10<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">Ten</span></div>
-        <div class="pc red plain"><span class="c">9<i><svg class="s" width="14" height="14" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg></i></span><svg width="48%" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><use href="#heart"/></svg><span class="tag">Nine</span></div>
-      </div>
-      <p class="order-note">Highest on the left. In the other suits, cards rank Ace, King, Queen, Jack, 10, 9. The Left Bower always counts as trump, never as its printed suit.</p>
+      <a class="tile" data-live="true" href="/crazyeights/">
+        <div class="tile-art" aria-hidden="true"><img src="/assets/img/crazyeights/icon-192.png" width="64" height="64" alt=""></div>
+        <h2>Our Crazy Eights</h2>
+        <p>Match suit or rank, and play an eight anytime.</p>
+        <span class="tile-cta">See the game</span>
+      </a>
     </div>
-
-    <div class="score-table">
-      <div class="score"><b>1</b><span>Calling team wins 3 or 4 tricks</span></div>
-      <div class="score"><b>2</b><span>Calling team wins all 5 tricks</span></div>
-      <div class="score"><b>4</b><span>Going alone and winning all 5</span></div>
-      <div class="score"><b>2</b><span>Euchre: defenders stop the callers</span></div>
-    </div>
-
-    <div class="house">
-      <div class="card"><h3>Going alone</h3><p style="margin-top:.4em">Feeling bold? Play without your partner for bigger points. Your partner sits out the hand.</p></div>
-      <div class="card"><h3>Stick the dealer</h3><p style="margin-top:.4em">If everyone passes twice, the dealer must name trump. It's on by default and easy to turn off in Settings.</p></div>
-    </div>
-    <p class="more">The app also has a quick How to Play guide and optional hints, right on the home screen.</p>
-  </div>
-</section>
-
-<section class="private" id="privacy">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Private by design</span>
-      <h2>Just the game. Nothing else.</h2>
-      <p class="lede">Our Euchre doesn't have a server, an account system, ads, or analytics. Your first name stays on your device and is shown only to the people at your table.</p>
-      <p><a href="privacy.html">Read the privacy policy</a></p>
-    </div>
-    <ul>
-      <li><b>No data collected</b>We don't collect, sell, or share anything.</li>
-      <li><b>Stays on your device</b>Your history, rankings, and awards live only on your device.</li>
-      <li><b>Nearby is direct</b>Devices at your table connect directly with Bluetooth and Wi&#8209;Fi.</li>
-      <li><b>Online uses Game Center</b>Apple handles sign&#8209;in and matching under its privacy policy.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow">Questions</span>
-      <h2>Good to know.</h2>
-    </div>
-    <div class="faq-list">
-      <details><summary>Do I need internet to play with friends?</summary><div class="ans"><p>Not for nearby play. Tables in the same room connect with Bluetooth and Wi&#8209;Fi directly between devices. Online play needs an internet connection.</p></div></details>
-      <details><summary>Why can't my friend find my table?</summary><div class="ans"><p>Check these three things:</p><ul><li>In Settings, open Our Euchre and make sure <strong>Local Network</strong> is turned on.</li><li>Make sure Wi&#8209;Fi and Bluetooth are on, and the devices are close together.</li><li>Make sure everyone has the <strong>same version</strong> of Our Euchre. Update from the App Store if needed.</li></ul></div></details>
-      <details><summary>Does everyone need the same version?</summary><div class="ans"><p>Yes. When we improve how devices talk to each other, older versions can't share a table with newer ones. If someone can't join, ask them to update the app.</p></div></details>
-      <details><summary>Can I play online with someone on the same Apple ID?</summary><div class="ans"><p>For nearby play, yes. Every device is its own player. For online play with Game Center, each player needs a different Game Center account, since one account can't match itself.</p></div></details>
-      <details><summary>What is table mode?</summary><div class="ans"><p>One iPad or iPhone becomes the shared table in the middle of the room, showing the cards as they're played. Everyone else holds their hand on their own phone, turned sideways. <a href="#table-mode">Learn more</a>.</p></div></details>
-      <details><summary>What do the auto&#8209;play and hints do?</summary><div class="ans"><p>If you only have one card left, or only one card that follows suit, the app can play it for you after a short pause and tell you why. Hints are optional tips for new players. Both can be turned off in Settings.</p></div></details>
-      <details><summary>What is stick the dealer?</summary><div class="ans"><p>If everyone passes in both rounds, the dealer has to name trump instead of the cards being dealt again. It's on by default and you can turn it off in Settings.</p></div></details>
-      <details><summary>Is it really free? What does it collect?</summary><div class="ans"><p>It's free, with no ads and no in&#8209;app purchases. It collects no data and needs no account. See the <a href="privacy.html">privacy policy</a>.</p></div></details>
-      <details><summary>Which devices does it work on?</summary><div class="ans"><p>iPhone and iPad.</p></div></details>
-    </div>
-    <p class="more">More help on the <a href="support.html">support page</a>, or email <a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>.</p>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap">
-    <img class="app-icon" src="assets/img/icon-256.webp" width="96" height="96" alt="Our Euchre app icon" loading="lazy">
-    <h2>Deal me in.</h2>
-    <p>Our Euchre is coming to the App Store for iPhone and iPad. Free, friendly, and ready for game night.</p>
-    <div class="cta-row"><a class="btn btn-store is-soon" data-store aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3.4" fill="#5b3df5"/><use href="#spade" x="8" y="7" width="8" height="8" fill="#fff"/><rect x="10" y="18.2" width="4" height="1.2" rx=".6" fill="#fff" opacity=".8"/></svg><span><small>Coming soon to the</small><strong>App Store</strong></span></a><a class="btn btn-ghost" href="support.html">Get help</a></div>
   </div>
 </section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <div class="foot-brand"><img src="assets/img/icon-192.png" width="40" height="40" alt="" aria-hidden="true">Our Euchre</div>
-      <p>Euchre with friends, anywhere. Free for iPhone and iPad.<br>Made by Our Games.</p>
+      <div class="foot-brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#mark"/></svg></span>Our Games</div>
+      <p>Easy games to play with people you know.<br>Made by Our Games.</p>
     </div>
     <nav class="foot-links" aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy policy</a>
+      <a href="/">Home</a>
+      <a href="/support.html">Support</a>
+      <a href="/privacy.html">Privacy policy</a>
       <a href="mailto:support@ourgamesapp.com">support@ourgamesapp.com</a>
     </nav>
     <div class="fine">
-      <p>No ads. No tracking. No accounts. No data collected. This website sets no cookies and loads nothing from other sites.</p>
-      <p>Apple, App Store, iPhone, iPad, and Game Center are trademarks of Apple Inc. Our Euchre is an independent app and is not affiliated with or endorsed by Apple.</p>
+      <p>No ads. No tracking. No accounts. This website sets no cookies and loads nothing from other sites.</p>
       <p>&copy; 2026 Our Games</p>
     </div>
   </div>
 </footer>
+<script src="/assets/js/games-launch.js" defer></script>
 </body>
 </html>
