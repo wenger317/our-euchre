@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8JRQABR36K.com.brandonwenger.euchre"],
+        "components": [
+          { "/": "/join", "comment": "Tap-to-join a table" },
+          { "/": "/join/", "comment": "Tap-to-join a table" }
+        ]
+      }
+    ]
+  }
+}

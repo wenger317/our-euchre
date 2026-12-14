@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a table · Our Games</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin:0; font-family: -apple-system, system-ui, sans-serif; background:#3b2a8f; color:#fff; text-align:center; }
+  main { max-width: 420px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 30px; margin: 0 0 8px; }
+  .code { font-size: 44px; font-weight: 900; letter-spacing: 6px; background:#fff; color:#3b2a8f; border-radius:18px; padding:14px 0; margin: 18px 0; }
+  a.btn { display:block; background:#2fbf71; color:#fff; font-weight:800; font-size:20px; text-decoration:none; border-radius:16px; padding:16px; margin: 12px 0; }
+  a.alt { background:#ffffff22; }
+  p { font-size: 17px; line-height: 1.4; opacity: .92; }
+  footer { margin-top: 36px; font-size: 13px; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Join a table</h1>
+  <p>Open Our Games, tap <b>Join a Table</b>, and type this code:</p>
+  <div class="code" id="code">······</div>
+  <a class="btn" id="open" href="ourgames://table">Open in Our Games</a>
+  <a class="btn alt" href="https://apps.apple.com/app/id6842984771">Get Our Games free</a>
+  <p>Euchre, Spades, Pinochle, Hearts, Gin Rummy and Crazy Eights. Play with people in the room or far away with Apple's Game Center.</p>
+  <footer>© 2026 Our Games</footer>
+</main>
+<script>
+  // Only letters and digits from the table alphabet are shown; nothing is sent anywhere.
+  var q = new URLSearchParams(location.search);
+  var t = (q.get("t") || "").toUpperCase();
+  var h = (q.get("h") || "").slice(0, 16);
+  if (/^[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{6}$/.test(t)) {
+    document.getElementById("code").textContent = t;
+    document.getElementById("open").href = "ourgames://table?t=" + t + (h ? "&h=" + encodeURIComponent(h) : "");
+    if (h) document.getElementById("title").textContent = "Join " + h + "'s table";
+  } else {
+    document.getElementById("code").textContent = "Ask for the code";
+  }
+</script>
+</body>
+</html>
